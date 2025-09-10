@@ -1,0 +1,15 @@
+.compare-btn {
+  width: 142px;
+  height: 48px;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  background-color: #383a48;
+  opacity: 0.6; 
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.2s ease;
+}
+
+

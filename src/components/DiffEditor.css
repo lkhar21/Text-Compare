@@ -1,0 +1,19 @@
+.diff-editor {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.diff-editor textarea {
+  flex: 1;
+  height: 300px;
+  padding: 12px;
+  border: 1px solid #ffffff;
+  border-radius: 6px;
+  background-color: #F0F7FF;
+  color: rgb(0, 0, 0); 
+  font-size: 14px;
+  resize: none; 
+}
+
+
